@@ -1,0 +1,7 @@
+{
+  "version": 3,
+  "sources": [],
+  "sections": [
+    {"offset": {"line": 4, "column": 0}, "map": {"version":3,"sources":["file:///Users/satory/casepad/app/components/LogoutButton.tsx"],"sourcesContent":["\"use client\";\n\nimport { useRouter } from \"next/navigation\";\n\nexport default function LogoutButton() {\n    const router = useRouter();\n\n    const handleLogout = async () => {\n        // Удаляем сессию\n        const res = await fetch(\"/api/auth/admin/logout\", { method: \"POST\" });\n\n        if (res.ok) {\n            router.push(\"/admin/login\");\n        } else {\n            alert(\"Failed to logout\");\n        }\n    };\n\n    return (\n        <button onClick={handleLogout} className=\"px-4 py-2 bg-red-500 text-white rounded\">\n            Logout\n        </button>\n    );\n}\n"],"names":[],"mappings":";;;;;AAEA;;;AAFA;;AAIe,SAAS;;IACpB,MAAM,SAAS,IAAA,kJAAS;IAExB,MAAM,eAAe;QACjB,iBAAiB;QACjB,MAAM,MAAM,MAAM,MAAM,0BAA0B;YAAE,QAAQ;QAAO;QAEnE,IAAI,IAAI,EAAE,EAAE;YACR,OAAO,IAAI,CAAC;QAChB,OAAO;YACH,MAAM;QACV;IACJ;IAEA,qBACI,6LAAC;QAAO,SAAS;QAAc,WAAU;kBAA0C;;;;;;AAI3F;GAnBwB;;QACL,kJAAS;;;KADJ"}},
+    {"offset": {"line": 52, "column": 0}, "map": {"version":3,"sources":["file:///Users/satory/casepad/node_modules/next/navigation.js"],"sourcesContent":["module.exports = require('./dist/client/components/navigation')\n"],"names":[],"mappings":"AAAA,OAAO,OAAO","ignoreList":[0]}}]
+}

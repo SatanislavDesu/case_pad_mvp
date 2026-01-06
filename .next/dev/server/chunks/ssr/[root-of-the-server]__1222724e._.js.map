@@ -1,0 +1,6 @@
+{
+  "version": 3,
+  "sources": [],
+  "sections": [
+    {"offset": {"line": 18, "column": 0}, "map": {"version":3,"sources":["file:///Users/satory/casepad/app/page.tsx"],"sourcesContent":["import dynamic from \"next/dynamic\";\n\nconst ConnectWallet = dynamic(\n  () => import(\"./components/ConnectWallet\").then((m) => m.ConnectWallet),\n  {\n    ssr: false,\n    loading: () => (\n      <button className=\"px-4 py-2 rounded border\" disabled>\n        Loading wallet...\n      </button>\n    ),\n  }\n);\n\nexport default function Home() {\n  return (\n    <main className=\"min-h-screen flex items-center justify-center p-6\">\n      <div className=\"flex flex-col gap-4 items-center\">\n        <h1 className=\"text-2xl font-semibold\">CasePad</h1>\n        <ConnectWallet />\n      </div>\n    </main>\n  );\n}\n"],"names":[],"mappings":";;;;;AAAA;;;;AAEA,MAAM,gBAAgB,IAAA,0KAAO,EAC3B,IAAM,+HAAqC,IAAI,CAAC,CAAC,IAAM,EAAE,aAAa;;;;;;IAEpE,KAAK;IACL,SAAS,kBACP,8OAAC;YAAO,WAAU;YAA2B,QAAQ;sBAAC;;;;;;;AAO7C,SAAS;IACtB,qBACE,8OAAC;QAAK,WAAU;kBACd,cAAA,8OAAC;YAAI,WAAU;;8BACb,8OAAC;oBAAG,WAAU;8BAAyB;;;;;;8BACvC,8OAAC;;;;;;;;;;;;;;;;AAIT"}}]
+}
