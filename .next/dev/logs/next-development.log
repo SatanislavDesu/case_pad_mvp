@@ -1,4 +1,0 @@
-[00:00:01.611] Server  LOG     ✓ Ready in 1098ms
-[00:00:02.661] Server  ERROR   ⨯ ReferenceError: admin is not defined
-[00:00:03.311] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
-[00:00:04.334] Browser ERROR   uncaughtError: ReferenceError: admin is not defined
