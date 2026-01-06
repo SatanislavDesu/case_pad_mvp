@@ -1,0 +1,16 @@
+services:
+  db:
+    image: postgres:16
+    container_name: casepad_db
+    restart: unless-stopped
+    environment:
+      POSTGRES_USER: casepad
+      POSTGRES_PASSWORD: casepad_password
+      POSTGRES_DB: casepad
+    ports:
+      - "5432:5432"
+    volumes:
+      - casepad_pg:/var/lib/postgresql/data
+
+volumes:
+  casepad_pg:
